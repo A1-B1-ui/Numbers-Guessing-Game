@@ -70,6 +70,7 @@ guessInput.addEventListener("keydown", (event) => {
         play();
     }
 });
+init();
 
 
 
